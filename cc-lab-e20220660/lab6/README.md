@@ -27,7 +27,6 @@ My function code is in [lambda_function.py](lambda_function.py).
 ## Questions
 
 1. **Describe, step by step, what happens from the moment you click Upload until the log line appears in CloudWatch. Name each AWS service involved.**
-
    1. Amazon S3 stores the uploaded file in the bucket. This is a PUT event.
    2. The S3 trigger sends the event, with the bucket name and file name, to AWS Lambda.
    3. Lambda starts `educative-lambda-function` with the permissions of the IAM role `LabRole`.
@@ -40,7 +39,6 @@ My function code is in [lambda_function.py](lambda_function.py).
    The function writes to the same bucket that triggers it. An upload is a PUT event, but the function's `copy_object` is a Copy event, so a PUT-only trigger does not react to the function's own copy. With All object create events, each copy would start the function again. The second run would try to copy the file onto itself, S3 would refuse, and Lambda would retry the failed run. If the code wrote a new name each time, it would be an endless loop that costs money.
 
 3. **The function uses `LabRole`. Which two permissions does this role need for the function to work?**
-
    - Access to Amazon S3, to read, copy, delete and list the objects in the bucket.
    - Permission to write logs to Amazon CloudWatch Logs.
 
