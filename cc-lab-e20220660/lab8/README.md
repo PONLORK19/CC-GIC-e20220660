@@ -24,16 +24,17 @@
 
 ![Estimate summary](images/04-summary.png)
 
-| Service | Monthly cost (USD) | 12-month cost (USD) |
-|---|---:|---:|
-| Elastic Load Balancing | 51.47 | 617.64 |
-| Amazon EC2 | 32.19 | 386.31 |
-| Amazon RDS for MySQL | 263.17 | 3,158.04 |
-| **Total** | **346.83** | **4,161.96** |
+| Service                | Monthly cost (USD) | 12-month cost (USD) |
+| ---------------------- | -----------------: | ------------------: |
+| Elastic Load Balancing |              51.47 |              617.64 |
+| Amazon EC2             |              32.19 |              386.31 |
+| Amazon RDS for MySQL   |             263.17 |            3,158.04 |
+| **Total**              |         **346.83** |        **4,161.96** |
 
 ## 5. CSV export
 
 ![CSV export](images/05-csv-export.png)
+![CSV export](images/CVS.png)
 
 ## 6. Shared link
 
@@ -58,4 +59,3 @@
 4. **Why is it useful to estimate the cost of an architecture before deploying it?**
 
    It shows if the design fits the budget before any money is spent, and which service costs the most. Here that is RDS, so it is the first place to look for savings. It also lets me compare options, such as Multi-AZ and Single-AZ, and avoid an unexpected bill.
-
