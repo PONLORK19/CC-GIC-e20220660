@@ -48,5 +48,5 @@ My function code is in [lambda_function.py](lambda_function.py).
 
 ## Clean up
 
-- [ ] Lambda function deleted.
-- [ ] S3 bucket emptied and deleted.
+- [x] Lambda function deleted.
+- [x] S3 bucket emptied and deleted.

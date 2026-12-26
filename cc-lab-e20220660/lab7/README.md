@@ -67,5 +67,5 @@
 
 ## Clean up
 
-- [ ] `FruitsAPI` deleted.
-- [ ] `Fruits` table deleted.
+- [x] `FruitsAPI` deleted.
+- [x] `Fruits` table deleted.

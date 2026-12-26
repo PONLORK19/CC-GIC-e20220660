@@ -54,4 +54,4 @@ Line 9, the `Resource` line: `arn:aws:s3:::clab-datastore-e20220660/public/*`. T
 
 ## Clean up
 
-- [ ] All object versions deleted and the bucket deleted.
+- [x] All object versions deleted and the bucket deleted.
