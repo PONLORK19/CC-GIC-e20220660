@@ -34,7 +34,7 @@
 ## 5. CSV export
 
 ![CSV export](images/05-csv-export.png)
-![CSV export](images/CVS.png)
+![CSV export](images/CSV.png)
 
 ## 6. Shared link
 
