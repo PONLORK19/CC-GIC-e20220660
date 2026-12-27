@@ -73,8 +73,8 @@ Creating the cluster failed the first time with "Unable to assume the service li
 
 ## Clean up
 
-- [ ] ECS service and cluster deleted.
-- [ ] Load balancer and target group deleted.
-- [ ] Cloud9 environment (or EC2 build instance) deleted. (Not used: I built in CloudShell.)
-- [ ] ECR repository deleted.
-- [ ] Security groups `ecs-task-sg` and `alb-sg` deleted.
+- [x] ECS service and cluster deleted.
+- [x] Load balancer and target group deleted.
+- [x] Cloud9 environment (or EC2 build instance) deleted. (Not used: I built in CloudShell.)
+- [x] ECR repository deleted.
+- [x] Security groups `ecs-task-sg` and `alb-sg` deleted.
